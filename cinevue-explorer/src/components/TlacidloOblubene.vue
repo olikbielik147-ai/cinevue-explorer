@@ -10,7 +10,7 @@
 
 <script setup>
 import { computed } from 'vue'
-import { useOblubeneStore } from '@/stores/oblubeneStore'
+import { useOblubeneStore } from '@/stores/oblubene'
 
 const props = defineProps({
   film: {

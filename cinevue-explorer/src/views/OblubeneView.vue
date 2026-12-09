@@ -18,7 +18,7 @@
 </template>
 
 <script setup>
-import { useOblubeneStore } from '@/stores/oblubeneStore'
+import { useOblubeneStore } from '@/stores/oblubene'
 import FilmKarta from '@/components/FilmKarta.vue'
 
 const store = useOblubeneStore()

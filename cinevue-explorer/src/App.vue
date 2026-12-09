@@ -17,7 +17,7 @@
 </template>
 
 <script setup>
-import { useOblubeneStore } from '@/stores/oblubeneStore'
+import { useOblubeneStore } from '@/stores/oblubene'
 
 const store = useOblubeneStore()
 </script>
