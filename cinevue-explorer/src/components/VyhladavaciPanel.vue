@@ -1,6 +1,8 @@
 <template>
   <form @submit.prevent="odosliHladanie" class="hladanie-form">
     <input 
+      id="vyhladavanie-filmu"
+      name="vyhladavanie"
       type="text" 
       v-model="hladanyVyraz" 
       placeholder="Zadaj názov filmu (napr. Matrix)..." 
