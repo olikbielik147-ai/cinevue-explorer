@@ -58,11 +58,11 @@ const urlPlagatu = computed(() => {
 onMounted(async () => {
   const idFilmu = route.params.id
   try {
-    // Stiahneme detail filmu aj s hercami (credits) naraz
+    
     const odpoved = await fetch(`https://api.themoviedb.org/3/movie/${idFilmu}?api_key=${API_KLUC}&language=sk-SK&append_to_response=credits`)
     const data = await odpoved.json()
     detailFilmu.value = data
-    // Zoberieme prvých 8 hercov
+   
     herci.value = data.credits?.cast?.slice(0, 8) || []
   } finally {
     nacitavaSa.value = false

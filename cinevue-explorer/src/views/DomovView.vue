@@ -30,7 +30,7 @@ const nacitavaSa = ref(false)
 const chyba = ref('')
 const nadpisStranky = ref('Populárne filmy')
 
-// Funkcia na stiahnutie populárnych filmov
+
 const nacitajPopularne = async () => {
   nacitavaSa.value = true
   chyba.value = ''
@@ -47,7 +47,7 @@ const nacitajPopularne = async () => {
   }
 }
 
-// Funkcia spustená po odoslaní vyhľadávacieho formulára
+
 const spracujVyhladavanie = async (dotaz) => {
   if (!dotaz) {
     nacitajPopularne()
@@ -72,7 +72,7 @@ const spracujVyhladavanie = async (dotaz) => {
   }
 }
 
-// Pri prvom otvorení stránky stiahneme populárne filmy
+
 onMounted(() => {
   nacitajPopularne()
 })
