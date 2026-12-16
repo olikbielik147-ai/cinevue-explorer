@@ -20,7 +20,7 @@
 import { ref, onMounted } from 'vue'
 import FilmKarta from '@/components/FilmKarta.vue'
 import VyhladavaciPanel from '@/components/VyhladavaciPanel.vue'
-import Nacitavac from '@/components/Nacitavac.vue'
+import Nacitavac from '@/components/NacitavacKruh.vue'
 
 const API_KLUC = import.meta.env.VITE_TMDB_KLUC
 const ZAKLADNA_URL = 'https://api.themoviedb.org/3'
@@ -40,7 +40,7 @@ const nacitajPopularne = async () => {
     const odpoved = await fetch(`${ZAKLADNA_URL}/movie/popular?api_key=${API_KLUC}&language=sk-SK`)
     const data = await odpoved.json()
     filmy.value = data.results || []
-  } catch (err) {
+  } catch {
     chyba.value = 'Nepodarilo sa načítať filmy. Skontroluj API kľúč.'
   } finally {
     nacitavaSa.value = false
@@ -65,7 +65,7 @@ const spracujVyhladavanie = async (dotaz) => {
     if (filmy.value.length === 0) {
       chyba.value = 'Nenašli sa žiadne filmy zodpovedajúce hľadaniu.'
     }
-  } catch (err) {
+  } catch {
     chyba.value = 'Chyba pri vyhľadávaní.'
   } finally {
     nacitavaSa.value = false

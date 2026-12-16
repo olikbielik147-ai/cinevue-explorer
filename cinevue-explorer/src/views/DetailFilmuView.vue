@@ -37,7 +37,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import Nacitavac from '@/components/Nacitavac.vue'
+import Nacitavac from '@/components/NacitavacKruh.vue'
 import TlacidloOblubene from '@/components/TlacidloOblubene.vue'
 import HerecOdznak from '@/components/HerecOdznak.vue'
 
